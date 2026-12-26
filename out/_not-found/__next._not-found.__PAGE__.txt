@@ -2,45 +2,48 @@
 2:"/portfolio/_next/static/chunks/12zzghlqdi8c5.js"
 3:I[39756,["$2"],"default"]
 4:I[37457,["$2"],"default"]
-b:I[97367,["$2"],"OutletBoundary"]
-c:"$Sreact.suspense"
-f:"ViewportBoundary"
-10:I[97367,["$2"],"$f"]
-11:"MetadataBoundary"
-12:I[97367,["$2"],"$11"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
 :HL["/portfolio/_next/static/chunks/0aa7q2i2iepip.css","style"]
-6:X
-9:X
-9:C
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
-7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/portfolio/_next/static/chunks/0aa7q2i2iepip.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"kL-ksa_variable BMltbW_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfilePage\",\"mainEntity\":{\"@type\":\"Person\",\"@id\":\"https://sanchayancse.github.io/portfolio/#person\",\"name\":\"Sanchayan Das\",\"url\":\"https://sanchayancse.github.io/portfolio/\",\"jobTitle\":\"Engineering Lead\",\"description\":\"Kolkata-based Engineering Lead with 6+ years in React, Next.js and full-stack development, leading enterprise headless CMS migrations with Sitecore XM Cloud and Optimizely SaaS CMS.\",\"email\":\"mailto:sanchayandas1996@gmail.com\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Persistent Systems\"},\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Kolkata\",\"addressRegion\":\"West Bengal\",\"addressCountry\":\"IN\"},\"alumniOf\":{\"@type\":\"CollegeOrUniversity\",\"name\":\"KIIT University\"},\"sameAs\":[\"https://www.linkedin.com/in/sanchayan-das-sd/\"],\"knowsAbout\":[\"Next.js\",\"React\",\"TypeScript\",\"Node.js\",\"GraphQL\",\"Sitecore XM Cloud\",\"Optimizely SaaS CMS\",\"Headless CMS\",\"AWS\",\"Full-stack development\",\"Software engineering leadership\"]}}"}}]]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B1026"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sanchayan Das | Engineering Lead & Next.js Developer"}],["$","meta","1",{"name":"description","content":"Kolkata-based Engineering Lead with 6+ years in React, Next.js and full-stack development, leading enterprise headless CMS migrations with Sitecore XM Cloud and Optimizely SaaS CMS."}],["$","meta","2",{"name":"application-name","content":"Sanchayan Das Portfolio"}],["$","link","3",{"rel":"author","href":"https://sanchayancse.github.io/portfolio"}],["$","meta","4",{"name":"author","content":"Sanchayan Das"}],["$","meta","5",{"name":"keywords","content":"Sanchayan Das,Engineering Lead Kolkata,Next.js Engineering Lead,Next.js developer India,React developer Kolkata,full-stack developer India,headless CMS developer,headless CMS migration,Sitecore XM Cloud migration,Optimizely SaaS CMS,TypeScript,Node.js,GraphQL,software engineering leadership"}],["$","meta","6",{"name":"creator","content":"Sanchayan Das"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],"$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}],null]}],"$L27"]}],"p":"$@28","v":null,"s":"$6"}},"u":"$@29","b":"pnWUIIdXX3PzS8LL08Qjp"}
-d:null
-13:["$","link","9",{"rel":"canonical","href":"https://sanchayancse.github.io/portfolio/"}]
-14:["$","meta","10",{"property":"og:title","content":"Sanchayan Das | Engineering Lead & Next.js Developer"}]
-15:["$","meta","11",{"property":"og:description","content":"Kolkata-based Engineering Lead with 6+ years in React, Next.js and full-stack development, leading enterprise headless CMS migrations with Sitecore XM Cloud and Optimizely SaaS CMS."}]
-16:["$","meta","12",{"property":"og:url","content":"https://sanchayancse.github.io/portfolio/"}]
-17:["$","meta","13",{"property":"og:site_name","content":"Sanchayan Das"}]
-18:["$","meta","14",{"property":"og:locale","content":"en_IN"}]
-19:["$","meta","15",{"property":"og:image","content":"https://sanchayancse.github.io/portfolio/opengraph-image?e9735c74b100521d"}]
-1a:["$","meta","16",{"property":"og:image:type","content":"image/png"}]
-1b:["$","meta","17",{"property":"og:image:width","content":"1200"}]
-1c:["$","meta","18",{"property":"og:image:height","content":"630"}]
-1d:["$","meta","19",{"property":"og:image:alt","content":"Sanchayan Das, Engineering Lead and Next.js Developer"}]
-1e:["$","meta","20",{"property":"og:type","content":"website"}]
-1f:["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}]
-20:["$","meta","22",{"name":"twitter:title","content":"Sanchayan Das | Engineering Lead & Next.js Developer"}]
-21:["$","meta","23",{"name":"twitter:description","content":"Kolkata-based Engineering Lead with 6+ years in React, Next.js and full-stack development, leading enterprise headless CMS migrations with Sitecore XM Cloud and Optimizely SaaS CMS."}]
-22:["$","meta","24",{"name":"twitter:image","content":"https://sanchayancse.github.io/portfolio/opengraph-image?e9735c74b100521d"}]
-23:["$","meta","25",{"name":"twitter:image:alt","content":"Sanchayan Das, Engineering Lead and Next.js Developer"}]
-24:["$","meta","26",{"name":"twitter:image:type","content":"image/png"}]
-25:["$","meta","27",{"name":"twitter:image:width","content":"1200"}]
-26:["$","meta","28",{"name":"twitter:image:height","content":"630"}]
-27:["$","meta",null,{"name":"next-size-adjust","content":""}]
-6:300
-29:true
-6:C
-8:"$undefined"
-5:"$undefined"
-28:"$undefined"
-e:"$undefined"
+5:T411,{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://sanchayancse.github.io/portfolio/#person","name":"Sanchayan Das","url":"https://sanchayancse.github.io/portfolio/","jobTitle":"Engineering Lead","description":"Kolkata Engineering Lead with 6+ years in React.js, Next.js, TypeScript and MERN stack development, plus Sitecore XM Cloud and Optimizely SaaS CMS migrations.","email":"mailto:sanchayandas1996@gmail.com","worksFor":{"@type":"Organization","name":"Persistent Systems"},"address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressRegion":"West Bengal","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"KIIT University"},"sameAs":["https://www.linkedin.com/in/sanchayan-das-sd/"],"knowsAbout":["Next.js","React.js","TypeScript","Node.js","GraphQL","MERN stack development","Sitecore XM Cloud development and migration","Optimizely SaaS CMS development and migration","Headless CMS","AWS","Full-stack development","Software engineering leadership"]}}7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/portfolio/_next/static/chunks/0aa7q2i2iepip.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"kL-ksa_variable BMltbW_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$5"}}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0B1026"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sanchayan Das | React, Next.js & Sitecore Developer"}],["$","meta","1",{"name":"description","content":"Kolkata Engineering Lead with 6+ years in React.js, Next.js, TypeScript and MERN stack development, plus Sitecore XM Cloud and Optimizely SaaS CMS migrations."}],["$","meta","2",{"name":"application-name","content":"Sanchayan Das Portfolio"}],["$","link","3",{"rel":"author","href":"https://sanchayancse.github.io/portfolio"}],["$","meta","4",{"name":"author","content":"Sanchayan Das"}],["$","meta","5",{"name":"keywords","content":"Sanchayan Das,Engineering Lead Kolkata,Next.js Engineering Lead,Next.js developer India,React developer Kolkata,full-stack developer India,headless CMS developer,headless CMS migration,Sitecore XM Cloud migration,Optimizely SaaS CMS,TypeScript,Node.js,GraphQL,software engineering leadership,React JS developer,React.js developer,MERN stack developer,Sitecore developer,Sitecore XM Cloud developer,Optimizely developer,SaaS CMS developer,TypeScript developer,Next.js developer,software developer Kolkata"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],"$L2b"]}],"p":"$@2c","v":null,"s":"$7"}},"u":"$@2d","b":"tIOBFd_OK2Ou2_aUuYzBZ"}
+e:null
+14:["$","meta","6",{"name":"creator","content":"Sanchayan Das"}]
+15:["$","meta","7",{"name":"robots","content":"index, follow"}]
+16:["$","meta","8",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}]
+17:["$","link","9",{"rel":"canonical","href":"https://sanchayancse.github.io/portfolio/"}]
+18:["$","meta","10",{"property":"og:title","content":"Sanchayan Das | React, Next.js & Sitecore Developer"}]
+19:["$","meta","11",{"property":"og:description","content":"Kolkata Engineering Lead with 6+ years in React.js, Next.js, TypeScript and MERN stack development, plus Sitecore XM Cloud and Optimizely SaaS CMS migrations."}]
+1a:["$","meta","12",{"property":"og:url","content":"https://sanchayancse.github.io/portfolio/"}]
+1b:["$","meta","13",{"property":"og:site_name","content":"Sanchayan Das"}]
+1c:["$","meta","14",{"property":"og:locale","content":"en_IN"}]
+1d:["$","meta","15",{"property":"og:image","content":"https://sanchayancse.github.io/portfolio/opengraph-image?e9735c74b100521d"}]
+1e:["$","meta","16",{"property":"og:image:type","content":"image/png"}]
+1f:["$","meta","17",{"property":"og:image:width","content":"1200"}]
+20:["$","meta","18",{"property":"og:image:height","content":"630"}]
+21:["$","meta","19",{"property":"og:image:alt","content":"Sanchayan Das, Engineering Lead and Next.js Developer"}]
+22:["$","meta","20",{"property":"og:type","content":"website"}]
+23:["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","22",{"name":"twitter:title","content":"Sanchayan Das | React, Next.js & Sitecore Developer"}]
+25:["$","meta","23",{"name":"twitter:description","content":"Kolkata Engineering Lead with 6+ years in React.js, Next.js, TypeScript and MERN stack development, plus Sitecore XM Cloud and Optimizely SaaS CMS migrations."}]
+26:["$","meta","24",{"name":"twitter:image","content":"https://sanchayancse.github.io/portfolio/opengraph-image?e9735c74b100521d"}]
+27:["$","meta","25",{"name":"twitter:image:alt","content":"Sanchayan Das, Engineering Lead and Next.js Developer"}]
+28:["$","meta","26",{"name":"twitter:image:type","content":"image/png"}]
+29:["$","meta","27",{"name":"twitter:image:width","content":"1200"}]
+2a:["$","meta","28",{"name":"twitter:image:height","content":"630"}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+2d:true
+7:C
+9:"$undefined"
+6:"$undefined"
+2c:"$undefined"
+f:"$undefined"

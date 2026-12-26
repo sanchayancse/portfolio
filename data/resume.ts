@@ -5,7 +5,7 @@ export const profile = {
   email: "sanchayandas1996@gmail.com",
   linkedin: "https://www.linkedin.com/in/sanchayan-das-sd/",
   intro:
-    "Based in Kolkata, India, I am an Engineering Lead and full-stack developer with 6+ years building enterprise web apps. I lead React and Next.js teams delivering headless CMS projects, including Sitecore XM Cloud and Optimizely SaaS CMS migrations.",
+    "Based in Kolkata, India, I am an Engineering Lead and full-stack software developer with 6+ years building React.js, Next.js, TypeScript, and MERN stack applications. I lead teams delivering headless CMS projects, including Sitecore XM Cloud and Optimizely SaaS CMS migrations.",
 };
 
 export const migrations = [
