@@ -2,7 +2,7 @@ export const profile = {
   name: "Sanchayan Das",
   title: "Engineering Lead at Persistent Systems",
   location: "Kolkata, India",
-  email: "sanchayandas1996@gmail.com",
+  email: "sanchayanaws@gmail.com",
   linkedin: "https://www.linkedin.com/in/sanchayan-das-sd/",
   intro:
     "Based in Kolkata, India, I am an Engineering Lead and full-stack software developer with 6+ years building React.js, Next.js, TypeScript, and MERN stack applications. I lead teams delivering headless CMS projects, including Sitecore XM Cloud and Optimizely SaaS CMS migrations.",
