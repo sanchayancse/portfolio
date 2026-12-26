@@ -37,10 +37,10 @@ export const metadata: Metadata = {
     "GraphQL",
     "software engineering leadership",
   ],
-  alternates: { canonical: "/" },
+  alternates: { canonical: `${siteUrl}/` },
   openGraph: {
     type: "website",
-    url: siteUrl,
+    url: `${siteUrl}/`,
     siteName: "Sanchayan Das",
     title: siteTitle,
     description: siteDescription,
@@ -61,8 +61,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  // After adding your site in Google Search Console, paste the verification code here:
-  // verification: { google: "YOUR_CODE" },
 };
 
 export const viewport: Viewport = {
@@ -78,7 +76,7 @@ const personJsonLd = {
     "@type": "Person",
     "@id": `${siteUrl}/#person`,
     name: profile.name,
-    url: siteUrl,
+    url: `${siteUrl}/`,
     jobTitle: "Engineering Lead",
     description: siteDescription,
     email: `mailto:${profile.email}`,

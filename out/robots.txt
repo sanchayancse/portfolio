@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://your-domain.com
-Sitemap: https://your-domain.com/sitemap.xml
+Host: sanchayancse.github.io
+Sitemap: https://sanchayancse.github.io/portfolio/sitemap.xml
